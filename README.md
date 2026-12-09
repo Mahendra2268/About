@@ -11,16 +11,19 @@
   <a href="mailto:mnaguboyina@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
+  <a href="https://github.com/Mahendra2268?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
+  </a>
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-I am a **Python Full-Stack Developer** based in **Hyderabad, India** with a B.Tech in **Artificial Intelligence & Data Science** from Saveetha School of Engineering. I enjoy building responsive web applications, designing clean RESTful APIs, and strengthening my algorithmic thinking through Data Structures and Algorithms.
+I am a **Python Full-Stack Developer** based in **Hyderabad, India** with a B.Tech in **Artificial Intelligence & Data Science** from Saveetha School of Engineering. I enjoy building responsive web applications, designing clean RESTful APIs, and strengthening my problem-solving skills through Data Structures and Algorithms.
 
 - 🔭 **Currently working on:** Full-stack web applications and backend systems
-- 🌱 **Currently learning:** Advanced JavaScript, Data Structures & Algorithms (30+ LeetCode problems solved in Java)
+- 🌱 **Currently learning:** JavaScript, Full-Stack Python Development, and Data Structures & Algorithms (30+ LeetCode problems solved)
 - 💼 **Open to:** Entry-level Software Development / Full-Stack Engineering roles
 - 🌐 **Portfolio:** [mahendra-n-portfolio.netlify.app](https://mahendra-n-portfolio.netlify.app/)
 - 📫 **Reach me at:** [mnaguboyina@gmail.com](mailto:mnaguboyina@gmail.com)
@@ -54,7 +57,7 @@ I am a **Python Full-Stack Developer** based in **Hyderabad, India** with a B.Te
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured Projects
 
 #### 🎓 Smart Learning Management System
 > A full-stack academic platform featuring dedicated modules and responsive dashboards for students, faculty, and administrators.
@@ -62,26 +65,4 @@ I am a **Python Full-Stack Developer** based in **Hyderabad, India** with a B.Te
 - **Key Highlights:**
   - Built intuitive, responsive dashboards and role-based frontend flows for Student, Faculty, and Admin portals.
   - Engineered RESTful APIs to manage authentication, user profiles, courses, and day-to-day academic operations.
-  - Integrated backend business logic with database persistence for seamless API communication.
-
----
-
-### 🎓 Education & Certifications
-
-- **B.Tech in Artificial Intelligence & Data Science** — Saveetha School of Engineering, Chennai *(2022 – 2026 | CGPA: 7.8/10)*
-- **Certifications:**
-  - ☁️ AWS Skill Builder Learner Guide
-  - 📊 HP – Data Science and Analytics
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="Mahendra's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+  - Integrated backend business
